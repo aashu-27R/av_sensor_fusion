@@ -1,0 +1,54 @@
+[
+  {
+    "scenario": "occluded_pedestrian_crossing",
+    "position_rmse_m": 0.124,
+    "velocity_rmse_mps": 0.351,
+    "track_continuity_coverage": 1.0,
+    "track_drops": 0,
+    "pass": true,
+    "thresholds": {
+      "position_rmse_m": 1.5,
+      "velocity_rmse_mps": 1.2,
+      "max_track_drops": 1
+    }
+  },
+  {
+    "scenario": "radar_dropout_lead_vehicle",
+    "position_rmse_m": 0.307,
+    "velocity_rmse_mps": 0.403,
+    "track_continuity_coverage": 1.0,
+    "track_drops": 0,
+    "pass": true,
+    "thresholds": {
+      "position_rmse_m": 1.5,
+      "velocity_rmse_mps": 1.2,
+      "max_track_drops": 1
+    }
+  },
+  {
+    "scenario": "sudden_braking_lead_vehicle",
+    "position_rmse_m": 0.555,
+    "velocity_rmse_mps": 1.925,
+    "track_continuity_coverage": 1.0,
+    "track_drops": 1,
+    "pass": false,
+    "thresholds": {
+      "position_rmse_m": 1.5,
+      "velocity_rmse_mps": 1.2,
+      "max_track_drops": 1
+    }
+  },
+  {
+    "scenario": "compound_occlusion_and_dropout",
+    "position_rmse_m": 0.152,
+    "velocity_rmse_mps": 0.416,
+    "track_continuity_coverage": 1.0,
+    "track_drops": 0,
+    "pass": true,
+    "thresholds": {
+      "position_rmse_m": 1.5,
+      "velocity_rmse_mps": 1.2,
+      "max_track_drops": 1
+    }
+  }
+]
